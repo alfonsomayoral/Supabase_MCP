@@ -1,0 +1,17 @@
+## Requirements for supabase_mcp
+# Core MCP runtime
+mcp
+
+# HTTP clients
+httpx>=0.24.0
+
+# Async Postgres client used by PostgresClient
+asyncpg>=0.27.0
+
+# ASGI / HTTP server (optional, used by create_asgi_app / uvicorn path)
+starlette>=0.26.1
+uvicorn>=0.20.0
+
+# Testing
+pytest>=7.2.0
+pytest-asyncio>=0.21.0
